@@ -1,0 +1,27 @@
+[
+  {
+    "name": "Foundation",
+    "url": "https://developer.apple.com/documentation/foundation",
+    "reason": "Use URL loading and caching APIs for the transport boundary."
+  },
+  {
+    "name": "SDWebImage",
+    "url": "https://github.com/SDWebImage/SDWebImage",
+    "reason": "Prefer an image pipeline when you need decoding and memory caching."
+  },
+  {
+    "name": "Masonry",
+    "url": "https://github.com/SnapKit/Masonry",
+    "reason": "Read existing constraint blocks in older projects before migrating views."
+  },
+  {
+    "name": "OCMock",
+    "url": "https://ocmock.org/",
+    "reason": "Stub protocol collaborators to check callbacks without real network requests."
+  },
+  {
+    "name": "XCTest",
+    "url": "https://developer.apple.com/documentation/xctest",
+    "reason": "Use expectations to detect missing or duplicate completions."
+  }
+]
